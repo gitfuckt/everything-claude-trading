@@ -374,7 +374,7 @@ You do everything yourself -- research, trading, risk, ops.
 
 ```bash
 # Install the plugin
-claude install-skill github:brainbytes-dev/everything-claude-trading
+/plugin install everything-claude-trading --marketplace gitfuckt/everything-claude-trading
 
 # Daily workflow
 claude /macro-outlook "today's market drivers"

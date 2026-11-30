@@ -23,7 +23,7 @@
 **Install the plugin:**
 
 ```bash
-claude install-skill github:brainbytes-dev/everything-claude-trading
+/plugin install everything-claude-trading --marketplace gitfuckt/everything-claude-trading
 ```
 
 **Start using it immediately:**
